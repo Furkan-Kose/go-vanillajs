@@ -6,13 +6,14 @@ import (
 	"io/ioutil"
 	"log"
 	"strings"
+	"os"
 
 	_ "github.com/lib/pq"
 )
 
 func main() {
 	// Database connection string for your remote PostgreSQL database
-	connStr := "postgres://username:password@remote-host:port/database?sslmode=disable"
+	connStr := os.Getenv("DATABASE_URL")
 
 	// Open database connection
 	db, err := sql.Open("postgres", connStr)

@@ -1587,8 +1587,8 @@ In *app.js* add the new functions to the app object:
         const q = urlParams.get("q");
         const order = urlParams.get("order") ?? "";
         app.Router.go(`/movies?q=${q}&order=${order}&genre=${genre}`);
-// ...
     }
+// ...
 ```
 
 
